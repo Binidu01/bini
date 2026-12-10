@@ -1,0 +1,1 @@
+import{c as e}from"./DocBlocks-CXBpT4su.js";import{n as t}from"./index-sN4Vata8.js";var n=t();function r({title:t,badge:r,description:i,url:a,editUrl:o,toc:s,prev:c,next:l,children:u}){return(0,n.jsx)(e,{title:t,badge:r,description:i,url:a,editUrl:o,toc:s,prev:c,next:l,children:u})}export{r as t};
