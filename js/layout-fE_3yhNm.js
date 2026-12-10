@@ -1,0 +1,1 @@
+import{n as e,o as t,s as n}from"./index-CBctGBVW.js";var r=n(t(),1),i=e();function a({children:e,modal:t}){return(0,i.jsxs)(r.Fragment,{children:[e,t]})}export{a as default};
