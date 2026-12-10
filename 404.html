@@ -1,1 +1,31 @@
-<!doctype html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <script type="module" crossorigin src="/js/index-D2AXdX0y.js"></script> </head> <body> <div id="root"><div class="bini-404-root"><div class="bini-404-container"><div class="bini-404-wrapper"><div class="bini-404-number">404</div><h1 class="bini-404-title">Page not found</h1><p class="bini-404-message">The page you&#x27;re looking for doesn&#x27;t exist or has been moved.</p><div><a href="/" class="bini-404-button">← Back to home</a></div></div></div><style>*{margin:0;padding:0;box-sizing:border-box}body{margin:0;padding:0}.bini-404-root{min-height:100vh;width:100%}.bini-404-container{min-height:100vh;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;background-color:#fff;font-family:system-ui,-apple-system,sans-serif}.bini-404-wrapper{max-width:42rem;margin:0 auto;display:flex;flex-direction:column;gap:1.5rem}.bini-404-number{font-size:8rem;font-weight:700;line-height:1;letter-spacing:-.025em;background:linear-gradient(135deg,#06b6d4,#3b82f6);-webkit-background-clip:text;background-clip:text;color:transparent}.bini-404-title{font-size:1.5rem;font-weight:600;color:#000}.bini-404-message{color:#737373;max-width:28rem;margin:0 auto}.bini-404-button{display:inline-block;padding:.75rem 2rem;border-radius:.5rem;background:linear-gradient(135deg,#06b6d4,#3b82f6);color:#fff;text-decoration:none;font-size:.875rem;font-weight:500;transition:opacity .2s;cursor:pointer;border:none}a{text-decoration:none}@media (prefers-color-scheme:dark){.bini-404-container{background-color:#000}.bini-404-title{color:#fff}.bini-404-message{color:#a3a3a3}}</style></div></div> </body> </html> 
+<!doctype html> <html lang="en"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>React for Cross-Platform</title> <script> (function() {
+    try {
+      var theme = localStorage.getItem('bini-theme');
+      var isDark = false;
+
+      if (theme === 'dark') {
+        isDark = true;
+      } else if (theme === 'light') {
+        isDark = false;
+      } else {
+        // Default to system
+        isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      }
+
+      if (isDark) {
+        document.documentElement.classList.add('dark');
+        document.documentElement.style.colorScheme = 'dark';
+        document.documentElement.style.backgroundColor = '#000000';
+        if (document.body) {
+          document.body.style.backgroundColor = '#000000';
+        }
+      } else {
+        document.documentElement.classList.remove('dark');
+        document.documentElement.style.colorScheme = 'light';
+        document.documentElement.style.backgroundColor = '#ffffff';
+        if (document.body) {
+          document.body.style.backgroundColor = '#ffffff';
+        }
+      }
+    } catch (e) {}
+  })(); </script> <script type="module" crossorigin src="/js/index-CBctGBVW.js"></script> <meta name="description" content="One codebase. Six platforms, Write React, ship everywhere."> <meta name="keywords" content="Bini.js, Bini, bini, bini.js, Bini framework, bini framework, Bini.js framework, bini.js framework, React framework, cross-platform React, cross-platform framework, React SPA framework, zero-config React, full-stack React, meta-framework, modern web framework, file-based routing, Hono API, API routes, SPA, single page application, cross-platform, native apps, native desktop, native mobile, Windows app, macOS app, Linux app, Android app, iOS app, Tauri, desktop application, mobile application, native binary, single codebase, write once run anywhere, Vite, React, TypeScript, JavaScript, Rust, Tailwind CSS, CSS Modules, Oxlint, Oxfmt, Rolldown, deployment, edge functions, Cloudflare Workers, Vercel, Netlify, Deno, Bun, Node.js, static export, SPA deployment, bini-router, bini-env, bini-native, bini-server, bini-overlay, bini-export, create-bini-app, developer experience, DX, zero config, fast development, HMR, hot module replacement, build tool, frontend framework, full-stack framework, open source framework, MIT licensed, Binidu Ranasinghe"> <meta name="author" content="Bini-Cooperations"> <meta name="theme-color" content="#00CFFF"> <meta property="og:type" content="website"> <meta property="og:site_name" content="Bini.js"> <meta property="og:url" content="https://bini.js.org/"> <meta property="og:title" content="React for Cross-Platform"> <meta property="og:description" content="One codebase. Six platforms, Write React, ship everywhere."> <meta property="og:locale" content="en_US"> <meta property="og:image" content="https://bini.js.org/og-image.png"> <meta property="og:image:width" content="1200"> <meta property="og:image:height" content="630"> <meta property="og:image:alt" content="Bini.js by Bini-Cooperations"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="React for Cross-Platform"> <meta name="twitter:description" content="One codebase. Six platforms, Write React, ship everywhere."> <meta name="twitter:creator" content="@binidu01"> <meta name="twitter:image" content="https://bini.js.org/og-image.png"> <meta name="twitter:image:alt" content="Bini.js by Bini-Cooperations"> <link rel="canonical" href="https://bini.js.org/"> <link rel="manifest" href="/site.webmanifest"> <link rel="icon" type="image/x-icon" href="/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"> <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://bini.js.org/#website","name":"Bini.js","alternateName":"Bini","url":"https://bini.js.org/","description":"One codebase. Six platforms, Write React, ship everywhere.","inLanguage":"en"},{"@type":"SoftwareApplication","@id":"https://bini.js.org/#software","name":"Bini.js","url":"https://bini.js.org/","description":"One codebase. Six platforms, Write React, ship everywhere.","applicationCategory":"DeveloperApplication","operatingSystem":"Web, Windows, macOS, Linux, Android, iOS","license":"https://opensource.org/licenses/MIT","codeRepository":"https://github.com/Binidu01/bini-cli","author":{"@type":"Organization","name":"Bini-Cooperations"},"publisher":{"@type":"Organization","name":"Bini-Cooperations"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script></head> <body> <div id="root"></div> </body> </html> 
